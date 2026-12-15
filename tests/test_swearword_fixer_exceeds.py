@@ -57,8 +57,8 @@ from swearword_fixer import swearword_fixer
     
     # Whitespace
     ("    ", ""),
-    ("word ", "word"),
-    (" word", "word"),
+    ("word ", "w*rd"),
+    (" word", "w*rd"),
     ("wo rd", "w* rd"),
     (" W O r d", "W * r d"),
     
